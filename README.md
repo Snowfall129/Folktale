@@ -12,6 +12,9 @@ As the creater of the game, my high score is obviously a five, however I initial
 
 If there are any bugs, glitches, or strange happenings, please bear with me as I am only just beginning to learn this programming language
 One final note, if the game has any weird dialogue  or snarky comments, I don't know how they got there, I was probably posessed by a ghost or something. His name is Bob. We are canon.
+
 Sorry, that last note was slightly weird, and I can't delete it. My sincere apologies.
 
-Remember, please have fun, and enjoy :)
+Finally, remember to please have fun, and enjoy :)
+
+- Creator + Bob
